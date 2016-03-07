@@ -190,7 +190,7 @@
 [Links]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#links
 [Navigating the Data Model]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#navigating-the-data-model
 [Fixed Entry Point URIs in the Data Model]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#fixed-entry-point-uris-in-the-data-model
-[Systems]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#systems
+[Systems]: https://github.com/shamimur/hp-proliant-sdk/wiki/Getting-Started#systems
 [Chassis]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#chassis
 [Managers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#managers
 [Basic Authentication]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#basic-authentication
